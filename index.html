@@ -5,12 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Yashoda Saud | Personal Portfolio</title>
+    <title>Yashoda Saud | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Ghibli Inspired Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -18,7 +18,9 @@
 <!-- Navigation -->
 <header>
     <nav class="navbar">
-        <div class="logo">Yashoda<span>.</span></div>
+        <a href="#home" class="logo">Yashoda<span>✿</span></a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
 
         <ul class="nav-links" id="navLinks">
             <li><a href="#home">Home</a></li>
@@ -28,179 +30,184 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-
-        <div class="menu-btn" id="menuBtn">
-            <i class="fas fa-bars"></i>
-        </div>
     </nav>
 </header>
 
 <!-- Home Section -->
-<section class="home" id="home">
+<section class="hero" id="home">
 
-    <div class="home-content">
-        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+    <div class="hero-content reveal">
 
-        <h1>Hello, I'm <span>Yashoda Saud</span></h1>
+        <p class="welcome">✿ WELCOME TO MY PORTFOLIO</p>
 
-        <h2>I'm a <span id="typing"></span></h2>
+        <h1>Hello, I'm<br>
+            <span>Yashoda Saud</span>
+        </h1>
+
+        <h2>
+            I'm a <span id="typing"></span>
+        </h2>
 
         <p class="intro">
-            A passionate IT Engineering student who loves learning
-            new technologies, exploring creative ideas and building
-            meaningful digital experiences.
+            I am a passionate Computer Science student who loves
+            technology, creativity and learning new things.
+            I enjoy creating websites, exploring programming
+            and turning creative ideas into reality.
         </p>
 
-        <div class="home-buttons">
-            <a href="#about" class="btn">Explore More</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        <div class="buttons">
+            <a href="#about" class="btn">Explore More ↗</a>
+            <a href="#contact" class="btn outline">Contact Me ♡</a>
         </div>
 
         <div class="social-links">
-            <a href="https://github.com/" target="_blank" aria-label="GitHub">
-                <i class="fab fa-github"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
-                <i class="fab fa-linkedin"></i>
-            </a>
-
-            <a href="mailto:your-email@example.com" aria-label="Email">
-                <i class="fas fa-envelope"></i>
-            </a>
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://linkedin.com/">LinkedIn</a>
+            <a href="mailto:your-email@example.com">Email</a>
         </div>
+
     </div>
 
-    <div class="home-image">
-        <div class="image-circle">
-            <i class="fas fa-user-graduate"></i>
+    <div class="hero-image reveal">
+
+        <div class="sun"></div>
+
+        <div class="profile-frame">
+            <img src="images/yashoda.webp" alt="Yashoda Saud">
         </div>
-        <div class="floating-text">Future Developer 🚀</div>
+
+        <div class="photo-note">
+            Future Developer ✨
+        </div>
+
+        <span class="flower">✿</span>
+
     </div>
 
 </section>
 
 <!-- About Section -->
-<section class="about section" id="about">
+<section class="section" id="about">
 
-    <div class="section-title">
+    <div class="section-title reveal">
         <p>GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
     </div>
 
-    <div class="about-content">
+    <div class="about-container">
 
-        <div class="about-box">
-            <i class="fas fa-user-graduate"></i>
-            <h3>Who Am I?</h3>
+        <div class="about-card reveal">
+
+            <h3>Nice to Meet You! ✿</h3>
 
             <p>
-                Hello! My name is Yashoda Saud. I am a Computer Science
-                Diploma student at Kisan Polytechnic Institute.
-                I am an enthusiastic learner who enjoys exploring
-                the world of technology and programming.
+                Hello! My name is Yashoda Saud. I am a Diploma
+                student in Computer Science at Kisan Polytechnic
+                Institute.
             </p>
 
             <p>
-                I believe that every new skill and every challenge
-                is an opportunity to grow. I enjoy learning web
-                development, improving my programming knowledge
-                and turning creative ideas into reality.
+                I am an enthusiastic learner who loves exploring
+                technology, programming and web development.
+                I enjoy learning new skills and creating
+                meaningful digital experiences.
             </p>
+
         </div>
 
-        <div class="about-box">
-            <i class="fas fa-lightbulb"></i>
-            <h3>My Personality</h3>
+        <div class="about-card reveal">
+
+            <h3>My Personality ✨</h3>
 
             <p>
-                I am a curious, dedicated and creative learner.
-                I believe in hard work, continuous learning,
-                self-improvement and staying positive.
+                I am a curious, creative and dedicated learner.
+                I believe in hard work, continuous learning
+                and self-improvement.
             </p>
 
             <p>
-                My goal is to become a skilled IT professional
-                and create useful digital solutions that can
-                make people's lives easier.
+                My dream is to become a skilled IT professional
+                and develop useful digital solutions.
             </p>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- Education Section -->
-<section class="education section" id="education">
+<!-- Education -->
+<section class="section education" id="education">
 
-    <div class="section-title">
+    <div class="section-title reveal">
         <p>MY ACADEMIC JOURNEY</p>
         <h2>My <span>Education</span></h2>
     </div>
 
-    <div class="education-card">
-        <div class="edu-icon">
-            <i class="fas fa-graduation-cap"></i>
-        </div>
+    <div class="education-card reveal">
+
+        <div class="edu-icon">🎓</div>
 
         <div>
-            <h3>Diploma in IT Engineering</h3>
+            <h3>Diploma in Computer Science</h3>
 
             <h4>Kisan Polytechnic Institute</h4>
 
             <p>
-                Currently pursuing my Diploma studies in IT Engineering,
-                developing knowledge in programming, database management,
+                Currently studying Computer Science and developing
+                knowledge in programming, database management,
                 web development and computer technologies.
             </p>
 
-            <span class="edu-status">Currently Studying</span>
+            <span class="status">Currently Studying</span>
         </div>
+
     </div>
 
 </section>
 
-<!-- Skills Section -->
-<section class="skills section" id="skills">
+<!-- Skills -->
+<section class="section" id="skills">
 
-    <div class="section-title">
+    <div class="section-title reveal">
         <p>WHAT I AM LEARNING</p>
         <h2>My <span>Skills</span></h2>
     </div>
 
     <div class="skills-container">
 
-        <div class="skill-card">
-            <i class="fab fa-html5 html"></i>
+        <div class="skill-card reveal">
+            <div class="skill-icon">5</div>
             <h3>HTML</h3>
             <p>Creating webpage structures.</p>
         </div>
 
-        <div class="skill-card">
-            <i class="fab fa-css3-alt css"></i>
+        <div class="skill-card reveal">
+            <div class="skill-icon">✿</div>
             <h3>CSS</h3>
             <p>Designing beautiful websites.</p>
         </div>
 
-        <div class="skill-card">
-            <i class="fab fa-js js"></i>
+        <div class="skill-card reveal">
+            <div class="skill-icon">JS</div>
             <h3>JavaScript</h3>
-            <p>Learning interactive web development.</p>
+            <p>Creating interactive websites.</p>
         </div>
 
-        <div class="skill-card">
-            <i class="fab fa-php php"></i>
+        <div class="skill-card reveal">
+            <div class="skill-icon">PHP</div>
             <h3>PHP</h3>
-            <p>Learning server-side programming.</p>
+            <p>Server-side programming.</p>
         </div>
 
-        <div class="skill-card">
-            <i class="fas fa-database db"></i>
+        <div class="skill-card reveal">
+            <div class="skill-icon">DB</div>
             <h3>MySQL</h3>
-            <p>Learning database management.</p>
+            <p>Database management.</p>
         </div>
 
-        <div class="skill-card">
-            <i class="fas fa-code code"></i>
+        <div class="skill-card reveal">
+            <div class="skill-icon">✧</div>
             <h3>Problem Solving</h3>
             <p>Improving logical thinking.</p>
         </div>
@@ -209,20 +216,19 @@
 
 </section>
 
-<!-- Projects Section -->
-<section class="projects section" id="projects">
+<!-- Projects -->
+<section class="section projects" id="projects">
 
-    <div class="section-title">
+    <div class="section-title reveal">
         <p>MY CREATIVE WORK</p>
         <h2>My <span>Projects</span></h2>
     </div>
 
     <div class="project-container">
 
-        <div class="project-card">
-            <div class="project-icon">
-                <i class="fas fa-car"></i>
-            </div>
+        <div class="project-card reveal">
+
+            <div class="project-image">🚙</div>
 
             <h3>Vehicle Management System</h3>
 
@@ -232,82 +238,84 @@
                 more convenient.
             </p>
 
-            <div class="project-tags">
+            <div class="tags">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>PHP</span>
             </div>
 
-            <span class="project-status">Learning Project</span>
         </div>
 
-        <div class="project-card">
-            <div class="project-icon">
-                <i class="fas fa-utensils"></i>
-            </div>
+        <div class="project-card reveal">
+
+            <div class="project-image">🍜</div>
 
             <h3>Online Food Ordering System</h3>
 
             <p>
                 A website concept where customers can explore
-                food items, place orders and manage their
-                food ordering experience.
+                food items and place online food orders.
             </p>
 
-            <div class="project-tags">
+            <div class="tags">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>PHP</span>
             </div>
 
-            <span class="project-status">Learning Project</span>
         </div>
 
     </div>
 
 </section>
 
-<!-- Goals Section -->
-<section class="goals section" id="goals">
+<!-- Goals -->
+<section class="section goals">
 
-    <div class="section-title">
+    <div class="section-title reveal">
         <p>MY FUTURE VISION</p>
         <h2>My <span>Goals</span></h2>
     </div>
 
     <div class="goal-container">
 
-        <div class="goal-card">
-            <i class="fas fa-laptop-code"></i>
-            <h3>Become a Developer</h3>
-            <p>To become a skilled and professional software developer.</p>
+        <div class="goal-card reveal">
+            <h3>💻 Become a Developer</h3>
+            <p>
+                To become a skilled and professional
+                software developer.
+            </p>
         </div>
 
-        <div class="goal-card">
-            <i class="fas fa-book-open"></i>
-            <h3>Keep Learning</h3>
-            <p>To continuously learn new technologies and improve my skills.</p>
+        <div class="goal-card reveal">
+            <h3>📚 Keep Learning</h3>
+            <p>
+                To continuously learn new technologies
+                and improve my skills.
+            </p>
         </div>
 
-        <div class="goal-card">
-            <i class="fas fa-rocket"></i>
-            <h3>Build Something Great</h3>
-            <p>To create innovative and useful digital solutions.</p>
+        <div class="goal-card reveal">
+            <h3>🚀 Create Something Great</h3>
+            <p>
+                To develop innovative and useful
+                digital solutions.
+            </p>
         </div>
 
     </div>
 
 </section>
 
-<!-- Contact Section -->
-<section class="contact section" id="contact">
+<!-- Contact -->
+<section class="section contact" id="contact">
 
-    <div class="section-title">
+    <div class="section-title reveal">
         <p>LET'S CONNECT</p>
         <h2>Contact <span>Me</span></h2>
     </div>
 
-    <div class="contact-box">
+    <div class="contact-box reveal">
 
         <h3>Have a Project or Idea?</h3>
 
@@ -325,9 +333,11 @@
             placeholder="Your Email" required>
 
             <textarea id="message"
-            placeholder="Write your message..." required></textarea>
+            placeholder="Your Message" required></textarea>
 
-            <button type="submit" class="btn">Send Message</button>
+            <button type="submit" class="btn">
+                Send Message ↗
+            </button>
 
         </form>
 
@@ -340,7 +350,7 @@
 <!-- Footer -->
 <footer>
 
-    <h2>Yashoda<span>.</span></h2>
+    <h2>Yashoda<span>✿</span></h2>
 
     <p>Learning Today, Creating Tomorrow.</p>
 
@@ -357,6 +367,8 @@
     </p>
 
 </footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
 
 <script src="script.js"></script>
 
